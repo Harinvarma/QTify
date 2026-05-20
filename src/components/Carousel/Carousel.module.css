@@ -1,0 +1,28 @@
+.carouselWrapper {
+  width: 100%;
+  position: relative;
+  overflow: visible;
+}
+
+.slide {
+  width: auto;
+}
+
+.navigationButton {
+  position: absolute;
+  top: 85px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.leftNavigation {
+  left: 0;
+  transform: translateX(-45%);
+}
+
+.rightNavigation {
+  right: 0;
+  transform: translateX(45%);
+}

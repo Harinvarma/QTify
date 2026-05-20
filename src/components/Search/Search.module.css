@@ -1,0 +1,35 @@
+.search {
+  width: 568px;
+  height: 48px;
+  display: flex;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-black);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0 16px;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+}
+
+.searchButton {
+  width: 66px;
+  border: none;
+  border-left: 1px solid var(--color-black);
+  background-color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.searchButton img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}

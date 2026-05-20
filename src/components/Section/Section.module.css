@@ -1,0 +1,63 @@
+.section {
+  background-color: var(--color-black);
+  padding: 24px 40px;
+  border-bottom: 1px solid var(--color-primary);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.sectionHeader h2 {
+  color: var(--color-white);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.toggleButton {
+  background: transparent;
+  border: none;
+  color: var(--color-primary);
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.tabsWrapper {
+  margin-bottom: 24px;
+}
+
+.tabs {
+  min-height: 40px !important;
+}
+
+.tab {
+  color: var(--color-white) !important;
+  font-family: "Poppins", sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  min-width: auto !important;
+  padding: 0 24px !important;
+  min-height: 40px !important;
+}
+
+.tab:first-child {
+  padding-left: 0 !important;
+}
+
+.tabIndicator {
+  height: 4px !important;
+  background-color: var(--color-primary) !important;
+  border-radius: 4px !important;
+}
